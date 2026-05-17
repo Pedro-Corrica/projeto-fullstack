@@ -13,7 +13,7 @@ app.post('/saudacao', (req, res) => {
     const nome = req.body.nome;
 
     const mensagem =
-        `Olá, ${nome}! Seja bem-vindo !!!`;
+        `Olá, ${nome}! Seja Bem-vindo(a), espero que goste!`;
 
     res.json({ mensagem });
 });
